@@ -1,40 +1,58 @@
-## **1. Run Length Encoding (RLE)**
+# 1. Run Length Encoding (RLE)
 
-**Given string:** `aaabbbcccddde`
+**Given String:** `aaabbbcccddde`
 
-### **1. Run Length Encoded Version (2.5 Marks)**
+## 1. Run Length Encoded Version (2.5 Marks)
 
 Run Length Encoding (RLE) is a lossless compression technique that replaces consecutive repeated characters with the character and its frequency (count).
 
-The given string contains:
+### Frequency Table
 
 | Character | Frequency |
-| --------- | --------- |
-| a         | 3         |
-| b         | 3         |
-| c         | 3         |
-| d         | 3         |
-| e         | 1         |
+|---|---:|
+| a | 3 |
+| b | 3 |
+| c | 3 |
+| d | 3 |
+| e | 1 |
 
-**RLE Output:**
+### RLE Output
 
-\\[ \boxed{3a3b3c3d1e} \\]
+Each character is represented by its count followed by the character.
 
-### **2. Compression Ratio (2.5 Marks)**
+**Encoded String:**
+
+`3a3b3c3d1e`
+
+---
+
+## 2. Compression Ratio (2.5 Marks)
 
 **Formula:**
 
-\\[ \text{Compression Ratio}= \frac{\text{Original Size}}{\text{Compressed Size}} \\]
+$$
+\text{Compression Ratio} =
+\frac{\text{Original Size}}{\text{Compressed Size}}
+$$
 
-Original string size = 13 characters
+- Original string size = **13 characters**
+- Compressed string size = **10 characters** (5 count-character pairs)
 
-Compressed string size = 10 characters (5 count-character pairs).
+Substituting the values:
 
-\\[ =\frac{13}{10}=1.3:1 \\]
+$$
+=\frac{13}{10}
+$$
 
-Final Answer
+$$
+=\boxed{1.3:1}
+$$
+
+### Final Answer
 
 **Compression Ratio = 1.3 : 1**
+
+**Note:** This calculation assumes each count and character occupies one character of storage (1 byte per character).
 
 ---
 
