@@ -2,7 +2,7 @@
 
 **Given String:** `aaabbbcccddde`
 
-## 1. Run Length Encoded Version (2.5 Marks)
+## a. Run Length Encoded Version (2.5 Marks)
 
 Run Length Encoding (RLE) is a lossless compression technique that replaces consecutive repeated characters with the character and its frequency (count).
 
@@ -26,7 +26,7 @@ Each character is represented by its count followed by the character.
 
 ---
 
-## 2. Compression Ratio (2.5 Marks)
+## b. Compression Ratio (2.5 Marks)
 
 **Formula:**
 
