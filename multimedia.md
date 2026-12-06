@@ -1,4 +1,44 @@
-# Huffman Encoding (2026)
+## **1. Run Length Encoding (RLE)**
+
+**Given string:** `aaabbbcccddde`
+
+### **1. Run Length Encoded Version (2.5 Marks)**
+
+Run Length Encoding (RLE) is a lossless compression technique that replaces consecutive repeated characters with the character and its frequency (count).
+
+The given string contains:
+
+| Character | Frequency |
+| --------- | --------- |
+| a         | 3         |
+| b         | 3         |
+| c         | 3         |
+| d         | 3         |
+| e         | 1         |
+
+**RLE Output:**
+
+\\[ \boxed{3a3b3c3d1e} \\]
+
+### **2. Compression Ratio (2.5 Marks)**
+
+**Formula:**
+
+\\[ \text{Compression Ratio}= \frac{\text{Original Size}}{\text{Compressed Size}} \\]
+
+Original string size = 13 characters
+
+Compressed string size = 10 characters (5 count-character pairs).
+
+\\[ =\frac{13}{10}=1.3:1 \\]
+
+Final Answer
+
+**Compression Ratio = 1.3 : 1**
+
+---
+
+# 2. Huffman Encoding (2026)
 
 **Given Message:** `AABBBBABBBCCCCDDDEEEECCCEEDDEEE`
 
